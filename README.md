@@ -1,0 +1,1 @@
+# λ∿ Spicetify Theme
